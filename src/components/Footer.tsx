@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Globe, Mail, Twitter, Linkedin, Github, Instagram } from 'lucide-react';
+import { Globe, Mail, Twitter, Linkedin, Github, Instagram, MessageCircle } from 'lucide-react';
 import { BRAND } from '../constants';
 
 export default function Footer() {
@@ -49,6 +49,12 @@ export default function Footer() {
             <li className="flex items-center gap-3">
               <Mail size={18} className="text-brand-accent" />
               <a href={`mailto:${BRAND.email}`} className="hover:text-brand-accent transition-colors">{BRAND.email}</a>
+            </li>
+            <li className="flex items-center gap-3">
+              <MessageCircle size={18} className="text-brand-accent" />
+              <a href="https://wa.me/2349137772630" target="_blank" rel="noopener noreferrer" className="hover:text-brand-accent transition-colors">
+                WhatsApp: +234 913 777 2630
+              </a>
             </li>
             <li className="text-sm">
               <p className="font-semibold text-white/80">Location:</p>

@@ -6,6 +6,9 @@ import { PORTFOLIO, TESTIMONIALS, STATS } from '../constants';
 import { ArrowRight, Star, LayoutDashboard, Bot, Calculator, Calendar } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
+import TestimonialsSlider from '../components/TestimonialsSlider';
+import FAQ from '../components/FAQ';
+
 export default function Home() {
   return (
     <div>
@@ -78,12 +81,12 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <div>
-              <h2 className="text-4xl md:text-5xl font-bold text-brand-dark mb-4">Featured Work</h2>
-              <p className="text-brand-dark/60 max-w-xl text-lg">
+              <h2 className="text-4xl md:text-5xl font-bold text-brand-dark dark:text-white mb-4">Featured Work</h2>
+              <p className="text-brand-dark/60 dark:text-white/60 max-w-xl text-lg">
                 A glimpse into the digital experiences we've crafted for our clients.
               </p>
             </div>
-            <Link to="/portfolio" className="bg-brand-dark text-white px-8 py-4 rounded-full font-bold hover:bg-brand-blue transition-all">
+            <Link to="/portfolio" className="bg-brand-dark dark:bg-brand-accent text-white dark:text-brand-dark px-8 py-4 rounded-full font-bold hover:bg-brand-blue dark:hover:bg-brand-neon transition-all">
               View All Projects
             </Link>
           </div>
@@ -120,38 +123,10 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="py-24 px-6 bg-brand-dark text-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold mb-4">What Our Clients Say</h2>
-            <div className="flex justify-center gap-1 text-brand-accent">
-              {[1, 2, 3, 4, 5].map(i => <Star key={i} size={20} fill="currentColor" />)}
-            </div>
-          </div>
+      <TestimonialsSlider />
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {TESTIMONIALS.map((t, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="bg-white/5 p-8 rounded-3xl border border-white/10"
-              >
-                <p className="text-lg text-brand-light/80 italic mb-8">"{t.content}"</p>
-                <div className="flex items-center gap-4">
-                  <img src={t.avatar} alt={t.name} className="w-12 h-12 rounded-full" referrerPolicy="no-referrer" />
-                  <div>
-                    <h4 className="font-bold">{t.name}</h4>
-                    <p className="text-sm text-brand-light/40">{t.role}</p>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* FAQ Section */}
+      <FAQ />
 
       {/* Newsletter Section */}
       <section className="py-24 px-6 bg-gray-50 dark:bg-dark-card">

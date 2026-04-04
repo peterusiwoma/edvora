@@ -12,9 +12,9 @@ import {
 
 export const BRAND = {
   name: 'EDVORA',
-  tagline: 'Building Digital Experiences for Growth & Innovation',
+  tagline: 'At EDVORA, we design and develop high-quality websites that help businesses, schools, and individuals establish a strong digital presence. From custom websites to school portals and portfolios, we deliver solutions that are fast, responsive, and built for growth.',
   email: 'edvora.ng@gmail.com',
-  phones: ['09137772630', '09163357393'],
+  phones: ['+234 913 777 2630', '+234 916 335 7393'],
   locations: {
     main: 'Wukari, Taraba State',
     headOffice: 'Jalingo, Taraba State'

@@ -43,7 +43,10 @@ export default function Contact() {
                   <Phone size={24} />
                 </div>
                 <div>
-                  <h4 className="text-lg font-bold text-brand-dark mb-1">Call Us</h4>
+                  <h4 className="text-lg font-bold text-brand-dark mb-1">Contact Us</h4>
+                  <a href="https://wa.me/2349137772630" target="_blank" rel="noopener noreferrer" className="text-brand-dark/60 hover:text-brand-neon transition-colors block mb-1">
+                    WhatsApp: +234 913 777 2630
+                  </a>
                   {BRAND.phones.map(phone => (
                     <p key={phone} className="text-brand-dark/60">{phone}</p>
                   ))}

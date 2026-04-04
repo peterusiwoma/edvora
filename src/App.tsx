@@ -13,6 +13,9 @@ import PricingCalculator from './pages/PricingCalculator';
 import Dashboard from './pages/Dashboard';
 import Booking from './pages/Booking';
 import Chatbot from './components/Chatbot';
+import WhatsAppIcon from './components/WhatsAppIcon';
+import WelcomePopup from './components/WelcomePopup';
+import ScrollToTop from './components/ScrollToTop';
 
 export default function App() {
   return (
@@ -34,6 +37,9 @@ export default function App() {
             </Routes>
           </main>
           <Chatbot />
+          <WhatsAppIcon />
+          <WelcomePopup />
+          <ScrollToTop />
           <Footer />
         </div>
       </Router>
